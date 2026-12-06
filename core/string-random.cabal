@@ -59,7 +59,7 @@ test-suite string-random-quickcheck
   ghc-options:      -threaded -rtsopts -with-rtsopts=-N
   build-depends:
       base
-    , pcre-heavy
+    , pcre2
     , QuickCheck
     , string-random
     , tasty
@@ -75,8 +75,7 @@ test-suite string-random-test
   ghc-options:      -threaded -rtsopts -with-rtsopts=-N
   build-depends:
       base
-    , bytestring
-    , pcre-heavy
+    , pcre2
     , string-random
     , tasty
     , tasty-hunit
