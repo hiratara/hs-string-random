@@ -27,7 +27,7 @@ library
   hs-source-dirs:   src
   build-depends:
       base           >=4.9     && <5
-    , QuickCheck     >=2.8.2   && <2.16
+    , QuickCheck     >=2.8.2   && <2.18
     , string-random  >=0.1     && <0.2
     , text           >=1.2.2.1 && <2.2
 
